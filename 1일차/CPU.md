@@ -2,7 +2,7 @@
 
 ## CPU의 주요구성요소
 
-![[CPU.png]]
+![[사진자료/CPU.png]]
 
 1. ALU
    - Arithmetic and Logical Unit
